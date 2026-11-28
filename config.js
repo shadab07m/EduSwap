@@ -6,7 +6,7 @@
     window.location.protocol === "file:";
 
   // Replace the production URL below with your Railway app URL after deploying backend/
-  const RAILWAY_BACKEND_URL = "https://YOUR-RAILWAY-APP.up.railway.app";
+  const RAILWAY_BACKEND_URL = "https://eduswap-production-7208bac7.up.railway.app";
 
   window.EDUSWAP_API_URL = isLocalHost
     ? "http://localhost:3000"
